@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Amarillas</title>
+    <style>
+        body {
+            background-color: #fff9c4; /* Amarillo claro de fondo */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #5d4037;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #fdd835; /* Amarillo brillante */
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #e65100; /* Naranja oscuro para contraste */
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .flower-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .flower-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .flower-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .flower-card h3 {
+            margin: 1rem 0 0.5rem;
+            color: #f57f17;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #fff176;
+            margin-top: 3rem;
+            color: #3e2723;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌸 Flores Amarillas 🌼</h1>
+        <p>La alegría y el sol en cada pétalo</p>
+    </header>
+
+    <main>
+        <p>
+            Las flores amarillas simbolizan la alegría, la amistad, la energía y la luz del sol. 
+            Son perfectas para alegrar cualquier rincón y transmitir buenos deseos.
+        </p>
+
+        <div class="gallery">
+            <div class="flower-card">
+                <img src="https://images.unsplash.com/photo-1520057783915-ea7064916b41?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Girasol">
+                <h3>Girasol</h3>
+                <p>Símbolo de lealtad y admiración.</p>
+            </div>
+            <div class="flower-card">
+                <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Tulipán amarillo">
+                <h3>Tulipán Amarillo</h3>
+                <p>Representa alegría y esperanza.</p>
+            </div>
+            <div class="flower-card">
+                <img src="https://images.unsplash.com/photo-1509967496481-6a26e8720e84?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Narciso">
+                <h3>Narciso</h3>
+                <p>Emblema de renacimiento y nueva vida.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>🌼 Creado con ❤️ para amantes de las flores amarillas | Repositorio de GitHub</p>
+    </footer>
+</body>
+</html>
